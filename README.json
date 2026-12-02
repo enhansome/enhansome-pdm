@@ -445,8 +445,8 @@
             "id": 776561040,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T07:14:29Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-02T02:09:06Z",
+            "open_issues": 2,
             "owner": "carstencodes",
             "repo": "pdm-audit",
             "stars": 4,
@@ -624,7 +624,7 @@
             "id": 583341074,
             "language": "Dockerfile",
             "license": "MIT",
-            "last_commit": "2026-12-01T00:39:24Z",
+            "last_commit": "2026-12-02T09:47:15Z",
             "open_issues": 1,
             "owner": "Seven45",
             "repo": "pdm-ci",
@@ -702,7 +702,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T15:56:51.576Z",
+    "last_updated": "2026-12-02T21:26:18.642Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome PDM plugins and resources",
